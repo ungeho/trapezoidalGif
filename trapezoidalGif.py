@@ -70,7 +70,7 @@ def update(frame):
     ax.set_ylim(-0.05, 0.5)
 
     ax.set_title(
-        f"Trapezoidal Rule e^x [{a},{b}]\n"
+        f"Trapezoidal Rule f(x) = x * exp(-x) [{a},{b}]\n"
         f"N = {N}, Approx = {approx:.6f}, True = {true_value:.6f}, Error = {error:.2e}"
     )
     ax.set_xlabel("x")
